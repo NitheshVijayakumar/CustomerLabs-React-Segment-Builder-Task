@@ -1,0 +1,160 @@
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+  }
+  
+  .modal-content {
+    background: #fff;
+    border-radius: 12px;
+    padding: 25px 30px;
+    width: 420px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    animation: fadeIn 0.3s ease-in-out;
+  
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+  
+      h2 {
+        font-size: 22px;
+        color: #1f2937;
+      }
+  
+      .close-btn {
+        background: none;
+        border: none;
+        font-size: 24px;
+        cursor: pointer;
+        color: #9ca3af;
+        transition: color 0.3s;
+  
+        &:hover {
+          color: #1f2937;
+        }
+      }
+    }
+  
+    label {
+      font-weight: 500;
+      font-size: 14px;
+      color: #374151;
+    }
+  
+    input,
+    select {
+      padding: 10px 12px;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      font-size: 14px;
+      outline: none;
+      transition: all 0.2s ease;
+  
+      &:focus {
+        border-color: #2563eb;
+        box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+      }
+    }
+  
+    .dropdown-row {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+  
+    .add-schema {
+      background: #2563eb;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      padding: 8px 14px;
+      font-size: 14px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+  
+      &:hover {
+        background: #1e40af;
+      }
+    }
+  
+    .blue-box {
+      background: #eff6ff;
+      padding: 15px;
+      border-radius: 10px;
+      min-height: 60px;
+  
+      h4 {
+        color: #1d4ed8;
+        margin-bottom: 8px;
+        font-size: 15px;
+      }
+  
+      .empty-text {
+        color: #6b7280;
+        font-size: 14px;
+      }
+  
+      .tag {
+        display: inline-block;
+        background: #dbeafe;
+        color: #1e3a8a;
+        padding: 6px 12px;
+        border-radius: 20px;
+        font-size: 13px;
+        margin: 4px;
+      }
+    }
+  
+    .modal-actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+  
+      .cancel-btn {
+        background: #e5e7eb;
+        border: none;
+        padding: 10px 16px;
+        border-radius: 8px;
+        cursor: pointer;
+        color: #374151;
+      }
+  
+      .save-btn {
+        background: #2563eb;
+        color: white;
+        border: none;
+        padding: 10px 16px;
+        border-radius: 8px;
+        font-weight: 500;
+        cursor: pointer;
+        transition: all 0.3s ease;
+  
+        &:hover {
+          background: #1e40af;
+        }
+      }
+    }
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(-10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  

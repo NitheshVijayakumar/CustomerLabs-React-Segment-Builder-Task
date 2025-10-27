@@ -1,0 +1,36 @@
+// styles/main.scss
+.app-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #c2e9fb, #a1c4fd);
+    font-family: 'Poppins', sans-serif;
+
+
+    .title {
+        font-size: 28px;
+        color: #1f2937;
+        margin-bottom: 30px;
+    }
+
+
+    .save-segment-btn {
+        background-color: #2563eb;
+        color: white;
+        border: none;
+        padding: 14px 32px;
+        border-radius: 10px;
+        cursor: pointer;
+        font-size: 18px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+
+
+        &:hover {
+            background-color: #1e40af;
+            transform: scale(1.05);
+        }
+    }
+}
